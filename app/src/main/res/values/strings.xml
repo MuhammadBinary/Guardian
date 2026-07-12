@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Guardian</string>
+    <string name="accessibility_service_label">Guardian Drift Watch</string>
+</resources>
